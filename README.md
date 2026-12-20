@@ -23,7 +23,8 @@ npm install
 npm run dev      # local play
 npm run build    # plain web build in dist/
 ```
-
+## Demo Link
+https://monsoon-survivors.netlify.app/
 ## Portal builds
 ```
 VITE_PLATFORM=poki npx vite build     # dist-poki/  (adds the Poki SDK)
